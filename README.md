@@ -2,8 +2,6 @@
 
 A React JS application that demonstrates **React Router**, **useContext (Global State Management)**, and **Dynamic UI Rendering** through a Student Dashboard.
 
----
-
 ## 🚀 Project Overview
 
 The **Favourite Student List** application allows users to:
@@ -18,8 +16,6 @@ The **Favourite Student List** application allows users to:
 
 This project demonstrates modern React concepts in a clean and professional dashboard UI.
 
----
-
 ## 🛠️ Technologies Used
 
 * React JS
@@ -27,8 +23,6 @@ This project demonstrates modern React concepts in a clean and professional dash
 * useContext Hook
 * useState Hook
 * CSS (Responsive Design)
-
----
 
 ## 📂 Folder Structure
 src/
@@ -40,7 +34,7 @@ src/
  ├── App.js
  ├── index.js
  └── App.css
-```
+ 
 ## ✨ Features
 
 ### ✅ Student List Page
@@ -71,9 +65,7 @@ src/
 * Professional dashboard design
 * Hover animations
 * Mobile responsive layout
-
----
-
+  
 ## 🧠 Concepts Covered
 
 * React Functional Components
@@ -91,8 +83,6 @@ src/
 * Duplicate students are prevented
 * Removing student updates UI instantly
 * Navigation between pages happens without reload
-
----
 
 ## 📸 UI Preview
 
